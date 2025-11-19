@@ -1,0 +1,22 @@
+{
+  "data": [
+    {
+      "name": "Mehmet",
+      "age": "35",
+      "id": "5",
+      "status": true
+    },
+    {
+      "name": "Ayşe",
+      "age": "28",
+      "id": "6",
+      "status": false
+    },
+    {
+      "name": "John",
+      "age": "42",
+      "id": "7",
+      "status": true
+    }
+  ]
+}
